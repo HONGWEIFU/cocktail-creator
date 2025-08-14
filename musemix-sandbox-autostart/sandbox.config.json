@@ -1,0 +1,9 @@
+{
+  "template": "node",
+  "scripts": {
+    "start": "npm run dev"
+  },
+  "openFiles": [
+    "src/App.jsx"
+  ]
+}
